@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Aeloryn Verse</title>
+  <meta name="description" content="Aeloryn Verse — honest reviews, curated picks, and affiliate-ready content." />
+  <meta name="robots" content="index,follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Aeloryn Verse" />
+  <meta property="og:description" content="A simple affiliate-ready website template with reviews and product picks." />
+  <meta property="og:type" content="website" />
+
+  <style>
+    :root{--accent:#1167b1;--muted:#666}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;line-height:1.5;margin:0;color:#111;background:#fafafa}
+    header{background:linear-gradient(90deg,#0b4f91 0%,#0f6fb0 100%);color:#fff;padding:18px}
+    .wrap{max-width:1000px;margin:20px auto;padding:0 16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:48px;height:48px;border-radius:8px;background:#fff;color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav a{color:#fff;margin-left:12px;text-decoration:none}
+    .hero{background:#f5f8fb;padding:28px;border-radius:12px;margin-top:18px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+    .card{background:#fff;border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(20,20,40,0.06);display:flex;flex-direction:column}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    .price{font-weight:700;margin-top:8px}
+    .muted{color:var(--muted);font-size:14px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--accent);color:#fff}
+    .disclosure{background:#fff7e6;border-left:4px solid #ffd166;padding:12px;border-radius:8px;margin-top:12px}
+    footer{margin-top:30px;padding:18px 0;border-top:1px solid #eee;color:#555}
+    .toplinks{display:flex;gap:12px;flex-wrap:wrap}
+    @media (min-width:820px){header{padding:22px}}
+    .hidden{display:none}
+    form{display:flex;gap:8px;margin-top:8px}
+    input[type=text]{flex:1;padding:10px;border-radius:8px;border:1px solid #ddd}
+    input[type=submit]{padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:#fff;font-weight:600}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo">AV</div>
+        <div>
+          <div style="font-weight:700;font-size:18px">Aeloryn Verse</div>
+          <div style="font-size:13px;color:rgba(255,255,255,0.9)">Honest reviews & curated picks</div>
+        </div>
+        <nav style="margin-left:auto">
+          <a href="#home">Home</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#about">About</a>
+          <a href="#privacy">Privacy</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="home">
+    <div class="disclosure" role="note">
+      <strong>Affiliate Disclosure:</strong> This site contains affiliate links. If you click an affiliate link and make a purchase, we may receive a commission at no additional cost to you. We only recommend products we trust.
+    </div>
+
+    <section class="hero">
+      <h1 style="margin:6px 0">Welcome to Aeloryn Verse</h1>
+      <p class="muted">Your source for simple, reliable product reviews and curated recommendations. Replace the placeholder affiliate tag <code>YOURTAG-20</code> with your own before applying to Amazon Associates.</p>
+      <form onsubmit="event.preventDefault();document.getElementById('reviews').scrollIntoView();">
+        <input type="text" placeholder="Search products, e.g. wireless earbuds" />
+        <input type="submit" value="Search" />
+      </form>
+    </section>
+
+    <section id="reviews">
+      <h2 style="margin-top:20px">Latest Reviews</h2>
+      <div class="grid" id="product-grid">
+
+        <article class="card" itemscope itemtype="http://schema.org/Product">
+          <img src="https://images.unsplash.com/photo-1580913428730-1f0f2a1d5f1e?q=80&w=1200&auto=format&fit=crop" alt="Wireless Earbuds" itemprop="image">
+          <h3 itemprop="name">AirSound Wireless Earbuds</h3>
+          <div class="muted">Compact, great battery life</div>
+          <div class="price">$49.99</div>
+          <p class="muted" style="margin-top:8px">Our take: Great budget earbuds for casual listeners.</p>
+          <a class="btn btn-primary" href="https://www.amazon.com/dp/B08EXAMPLE/?tag=YOURTAG-20" target="_blank" rel="noopener noreferrer nofollow">Buy on Amazon</a>
+          <a class="btn" style="margin-top:8px;text-decoration:underline;color:var(--accent)" href="#" onclick="showReview('r1')">Read short review</a>
+          <div id="r1" class="hidden" style="margin-top:10px">
+            <strong>Score:</strong> 4/5 — Comfortable, balanced sound. Not for audiophiles.
+          </div>
+        </article>
+
+        <article class="card" itemscope itemtype="http://schema.org/Product">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1200&auto=format&fit=crop" alt="Smart Speaker" itemprop="image">
+          <h3 itemprop="name">HomeVoice Mini Speaker</h3>
+          <div class="muted">Smart assistant built-in</div>
+          <div class="price">$79.00</div>
+          <p class="muted" style="margin-top:8px">Our take: Excellent voice recognition and compact design.</p>
+          <a class="btn btn-primary" href="https://www.amazon.com/dp/B09EXAMPLE/?tag=YOURTAG-20" target="_blank" rel="noopener noreferrer nofollow">Buy on Amazon</a>
+          <a class="btn" style="margin-top:8px;text-decoration:underline;color:var(--accent)" href="#" onclick="showReview('r2')">Read short review</a>
+          <div id="r2" class="hidden" style="margin-top:10px">
+            <strong>Score:</strong> 4.5/5 — Great for smart-home users, good sound for size.
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:28px">
+      <h2>About Aeloryn Verse</h2>
+      <p class="muted">Aeloryn Verse is a simple and lightweight review/affiliate website. It is designed to be clean and easy to navigate, making it ready for Amazon Associates verification. Replace images, ASINs, and affiliate tags with your own content.</p>
+    </section>
+
+    <section id="privacy" style="margin-top:28px">
+      <h2>Privacy & Policies</h2>
+      <p class="muted">We respect your privacy. This site may use basic analytics but does not sell personal information. Before applying to Amazon Associates, ensure you add a complete Privacy Policy and Terms of Use page tailored to your region.</p>
+    </section>
+
+    <section id="contact" style="margin-top:28px">
+      <h2>Contact</h2>
+      <p class="muted">Email: <a href="mailto:hello@aelorynverse.com">hello@aelorynverse.com</a></p>
+    </section>
+
+    <footer>
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap">
+          <div>© <span id="year"></span> Aeloryn Verse</div>
+          <div class="toplinks">
+            <a class="muted" href="#privacy">Privacy</a>
+            <a class="muted" href="#about">About</a>
+            <a class="muted" href="#contact">Contact</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = (new Date()).getFullYear();
+    function showReview(id){
+      var el = document.getElementById(id);
+      if(!el) return;
+      el.classList.toggle('hidden');
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Aeloryn Verse",
+    "url": "https://aelorynverse.com"
+  }\script>
+</body>
+</html>
